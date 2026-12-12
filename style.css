@@ -115,4 +115,15 @@ header nav a {
 header nav a:hover {
     color: #f4f6f9;
     text-decoration: underline;
+}h1 {
+    background-color: lightblue;
+    padding: 20px;
+    border: 2px solid navy;
+    margin: 30px;
+}nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
 }
