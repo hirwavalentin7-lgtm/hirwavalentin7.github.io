@@ -1,21 +1,16 @@
 
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
     <url>
         <loc>https://hirwavalentin7-lgtm.github.io/hirwavalentin7.github.io/</loc>
     </url>
-
     <url>
         <loc>https://hirwavalentin7-lgtm.github.io/hirwavalentin7.github.io/about.html</loc>
     </url>
-
     <url>
         <loc>https://hirwavalentin7-lgtm.github.io/hirwavalentin7.github.io/assignments/week01-git.html</loc>
     </url>
-
     <url>
         <loc>https://hirwavalentin7-lgtm.github.io/hirwavalentin7.github.io/assignments/week02-vscode.html</loc>
     </url>
-
 </urlset>
