@@ -97,3 +97,22 @@ footer {
 .about section p {
     line-height: 1.8;
 }
+/* Navigation menu */
+header nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+header nav a:hover {
+    color: #f4f6f9;
+    text-decoration: underline;
+}
